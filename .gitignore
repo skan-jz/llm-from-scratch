@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Large model weights & raw data
+weights/*.pt
+data/
+
+# Testing & IDE
+.pytest_cache/
+.vscode/
